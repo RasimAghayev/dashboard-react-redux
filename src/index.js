@@ -1,0 +1,2 @@
+﻿console.log('React app entry');
+

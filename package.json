@@ -1,0 +1,19 @@
+﻿{
+    "version":  "1.0.0",
+    "name":  "dashboardreactredux",
+    "scripts":  {
+                    "start":  "react-scripts start",
+                    "lint":  "eslint .",
+                    "build":  "react-scripts build",
+                    "test":  "react-scripts test"
+                },
+    "devDependencies":  {
+                            "eslint":  "^8.0.0",
+                            "react-scripts":  "5.0.1"
+                        },
+    "dependencies":  {
+                         "react":  "^18.2.0",
+                         "react-dom":  "^18.2.0"
+                     },
+    "private":  true
+}
