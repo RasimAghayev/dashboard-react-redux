@@ -1,2 +1,2 @@
-﻿console.log('React app entry');
+console.log('React app entry');
 
